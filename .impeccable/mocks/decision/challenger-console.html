@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Developer Console</title>
+<style>
+:root{--ground:#16171a;--panel:#1e2024;--seam:#2a2d33;--ink:#e6e8eb;--mute:#8b9099;--str:#7fd39b;--kw:#82aaff;--num:#f0a35e;--err:#f07178}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;overflow:hidden;background:var(--ground);color:var(--ink);font:13px/1.4 -apple-system,"SF Pro Text",system-ui,sans-serif;display:grid;grid-template-columns:48px 240px 1fr 1fr 300px;grid-template-rows:40px 1fr}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0 14px;border-bottom:1px solid var(--seam);background:var(--panel)}
+.top .k{margin-left:auto;color:var(--mute)}
+.chip{border:1px solid var(--seam);border-radius:4px;padding:3px 8px}
+.rail{border-right:1px solid var(--seam);display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:12px}
+.rail i{width:24px;height:24px;border-radius:4px;background:var(--panel)}
+.rail i.on{outline:1px solid var(--kw)}
+.p{border-right:1px solid var(--seam);display:flex;flex-direction:column;min-height:0}
+.h{padding:8px 12px;border-bottom:1px solid var(--seam);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-variant:small-caps}
+.run{padding:8px 12px;border-bottom:1px solid var(--seam);display:grid;grid-template-columns:1fr auto;gap:2px}
+.run.sel{background:var(--panel)}
+.run .s{font-size:11px;color:var(--mute)}
+.run .s.w{color:var(--err)}
+.body{flex:1;padding:12px;display:flex;flex-direction:column;gap:10px}
+.u{align-self:flex-end;background:var(--panel);border:1px solid var(--seam);border-radius:6px;padding:8px 10px;max-width:85%}
+.composer{margin:10px 12px 12px;border:1px solid var(--seam);border-radius:6px;padding:10px;color:var(--mute);display:flex;justify-content:space-between}
+.tl{display:grid;grid-template-columns:110px 1fr 56px;gap:8px;height:26px;align-items:center;border-bottom:1px solid #222429}
+.tl .n{color:var(--kw)} .tl .a{color:var(--str)} .tl .d{color:var(--num);text-align:right}
+.th{color:var(--mute);font-style:italic}
+.ins{flex:1;padding:12px;display:flex;flex-direction:column;gap:10px}
+.perm{border:1px solid var(--err);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.perm code{background:#121316;padding:6px;border-radius:4px;color:var(--str)}
+.btn{border:1px solid var(--seam);border-radius:4px;padding:5px 10px;text-align:center}
+.btn.p{background:var(--kw);color:#0d1220;border-color:var(--kw)}
+.danger{margin-top:auto;border:1px solid var(--err);color:var(--err);border-radius:4px;padding:6px;text-align:center}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px;color:var(--mute)}
+.kv b{color:var(--num);font-weight:400}
+</style></head><body>
+<header class="top"><b>Hermes</b><span class="chip">open-bps ▾</span><span class="chip mono">deepseek/deepseek-v4-flash</span><span class="k mono">⌘K</span></header>
+<nav class="rail"><i class="on"></i><i></i><i></i><i></i><i></i></nav>
+<section class="p"><div class="h">Runs</div>
+ <div class="run sel"><b>open-bps</b><span class="s w">needs approval</span><span class="s mono">0:37</span></div>
+ <div class="run"><b>quantlab</b><span class="s">running</span><span class="s mono">2:14</span></div>
+ <div class="run"><b>saas-metrics</b><span class="s">idle</span><span class="s mono">6m</span></div>
+</section>
+<section class="p"><div class="h">Chat</div>
+ <div class="body"><div class="u">Refactor the parser module and run the test suite. Clean the build dir first.</div><div>I'll inspect the parser, then clear <span class="mono">build/</span> and run <span class="mono">pytest -q</span>.</div></div>
+ <div class="composer"><span>Follow up…</span><span class="mono">⌘↵</span></div>
+</section>
+<section class="p"><div class="h">Stream</div>
+ <div class="body">
+  <div class="th">Parser tests live under tests/parser; build/ holds stale wheels…</div>
+  <div class="tl mono"><span class="n">read_file</span><span class="a">src/parser/core.py</span><span class="d">0.12s</span></div>
+  <div class="tl mono"><span class="n">search_files</span><span class="a">"def parse_"</span><span class="d">0.31s</span></div>
+  <div class="tl mono"><span class="n">terminal</span><span class="a">rm -rf build/</span><span class="d">held</span></div>
+ </div>
+</section>
+<aside class="p"><div class="h">Inspector</div>
+ <div class="ins">
+  <div class="perm"><b>Permission: terminal</b><code class="mono">rm -rf build/</code><span class="btn p">Deny ↵</span><span class="btn">Allow once</span><span class="btn">Allow for session</span></div>
+  <div class="kv mono"><span>in</span><b>12,481</b><span>out</span><b>1,092</b><span>reasoning</span><b>412</b><span>elapsed</span><b>0:42</b></div>
+  <div class="danger">Cancel run</div>
+ </div>
+</aside>
+</body></html>

@@ -1,0 +1,6 @@
+name: hcc-bots
+version: 0.1.0
+description: Developer bots for the Hermes Command Center (repo health, developer briefing) as Automation Blueprints
+author: Hermes Command Center
+provides_tools: []
+provides_hooks: []

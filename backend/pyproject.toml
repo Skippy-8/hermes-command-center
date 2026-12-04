@@ -1,0 +1,23 @@
+[project]
+name = "hcc-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-client-protocol==0.9.0",
+    "fastapi>=0.115",
+    "httpx>=0.27",
+    "pydantic>=2.9",
+    "sse-starlette>=2.1",
+    "uvicorn>=0.32",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]

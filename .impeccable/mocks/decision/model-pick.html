@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Calling Desk</title>
+<style>
+:root{--ground:#111111;--desk:#1b1b1d;--seam:#2c2c2f;--page:#e9e6df;--ink:#e9e6df;--mute:#8a8780;--standby:#d9483b;--go:#45b36b;--pencil:#a9a59b}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;overflow:hidden;background:var(--ground);color:var(--ink);font:13px/1.45 -apple-system,"SF Pro Text",system-ui,sans-serif;display:grid;grid-template-columns:56px 1fr}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+.rail{background:#0c0c0c;border-right:1px solid var(--seam);display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:14px}
+.rail i{width:28px;height:28px;border-radius:6px;background:var(--desk);display:block}
+.rail i.on{outline:1px solid var(--page)}
+.main{display:grid;grid-template-rows:44px 64px 1fr}
+.top{display:flex;align-items:center;gap:16px;padding:0 16px;border-bottom:1px solid var(--seam)}
+.chip{background:var(--desk);border:1px solid var(--seam);border-radius:6px;padding:4px 10px}
+.top .k{margin-left:auto;color:var(--mute)}
+.lamps{display:flex;align-items:center;gap:28px;padding:0 16px;border-bottom:1px solid var(--seam);background:#151515}
+.lamp{display:flex;align-items:center;gap:10px}
+.lamp b{width:16px;height:16px;border-radius:50%;background:#333}
+.lamp.sb b{background:var(--standby);box-shadow:0 0 14px var(--standby)}
+.lamp.go b{background:var(--go)}
+.lamp span{color:var(--mute)}
+.work{display:grid;grid-template-columns:1fr 1.1fr;min-height:0}
+.pane{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--seam)}
+.ph{padding:10px 16px;border-bottom:1px solid var(--seam);font-weight:600;display:flex;gap:10px}
+.ph span{font-weight:400;color:var(--mute)}
+.msgs{flex:1;padding:16px;display:flex;flex-direction:column;gap:14px}
+.u{align-self:flex-end;background:var(--desk);border:1px solid var(--seam);border-radius:8px;padding:8px 12px;max-width:80%}
+.composer{margin:12px 16px 16px;border:1px solid var(--seam);border-radius:8px;padding:12px;color:var(--mute);display:flex;justify-content:space-between;background:var(--desk)}
+.script{flex:1;padding:12px 16px;display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:56px 1fr 64px;gap:12px;min-height:30px;align-items:center;border-bottom:1px solid #1e1e20}
+.cue{color:var(--pencil);text-align:right;font-size:12px}
+.row .d{text-align:right;color:var(--mute)}
+.note{color:var(--pencil);font-style:italic}
+.call{margin:10px 0;border:1px solid var(--seam);border-radius:6px;background:#1d1716;display:grid;grid-template-columns:56px 1fr;gap:12px;padding:14px 14px 14px 0}
+.call .cue{color:var(--standby);font-weight:700;font-size:13px}
+.call .t{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.call code{background:#100c0b;padding:6px 8px;border-radius:4px;display:block;margin-bottom:8px}
+.btns{display:flex;gap:8px}
+.btn{border:1px solid var(--seam);background:var(--desk);border-radius:6px;padding:5px 12px}
+.btn.go{background:var(--go);color:#0b1a10;border-color:var(--go)}
+.btn.hold{background:var(--page);color:#111}
+.foot{display:flex;gap:18px;padding:8px 16px;border-top:1px solid var(--seam);color:var(--mute);font-size:12px}
+</style></head><body>
+<nav class="rail"><i class="on"></i><i></i><i></i><i></i><i></i></nav>
+<div class="main">
+ <header class="top"><b>Hermes</b><span class="chip">open-bps ▾</span><span class="chip mono">deepseek/deepseek-v4-flash</span><span class="k mono">⌘K</span></header>
+ <section class="lamps">
+  <div class="lamp sb"><b></b><strong>Standby · open-bps</strong><span class="mono">waiting 0:37</span></div>
+  <div class="lamp go"><b></b><strong>quantlab</strong><span class="mono">running 2:14</span></div>
+  <div class="lamp"><b></b><strong>saas-metrics</strong><span class="mono">idle 6m</span></div>
+ </section>
+ <section class="work">
+  <div class="pane">
+   <div class="ph">open-bps <span>ACP · local-0cc6…</span></div>
+   <div class="msgs"><div class="u">Refactor the parser module and run the test suite. Clean the build dir first.</div><div>I'll inspect the parser layout, then clear <span class="mono">build/</span> and run <span class="mono">pytest -q</span>.</div></div>
+   <div class="composer"><span>Follow up…</span><span class="mono">⌘↵ Send</span></div>
+  </div>
+  <div class="pane">
+   <div class="ph">Calling script <span>thought · tools</span></div>
+   <div class="script">
+    <div class="row"><span class="cue mono">Q1</span><span class="note">Parser tests live under tests/parser; build/ holds stale wheels…</span><span></span></div>
+    <div class="row"><span class="cue mono">Q2</span><span class="mono">read_file  src/parser/core.py</span><span class="d mono">0.12s</span></div>
+    <div class="row"><span class="cue mono">Q3</span><span class="mono">search_files  "def parse_"</span><span class="d mono">0.31s</span></div>
+    <div class="call"><span class="cue mono">Q4</span><div><div class="t"><span>Standby: terminal</span><span class="mono">4:23</span></div><code class="mono">rm -rf build/</code><div class="btns"><span class="btn hold">Hold ↵</span><span class="btn go">Go once A</span><span class="btn">Go for session S</span></div></div></div>
+    <div class="row"><span class="cue mono">Q5</span><span class="mono" style="color:var(--mute)">terminal  pytest -q  (after Q4)</span><span class="d mono">—</span></div>
+   </div>
+   <div class="foot mono"><span>in 12,481</span><span>out 1,092</span><span>reasoning 412</span><span>0:42</span></div>
+  </div>
+ </section>
+</div>
+</body></html>

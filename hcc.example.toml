@@ -1,0 +1,8 @@
+# Copy to hcc.local.toml (gitignored) and list your own folders. Paths are relative to your home folder.
+
+# Folders the dashboard never hands to Hermes, nor shows in history. Matching ignores case.
+# A trailing * matches any name that starts with the rest ("Clients*" also covers "Clients Archive").
+deny = ["Clients*", "Trading/conf", "Documents/Taxes*"]
+
+# Folders outside ~/Projects that appear in the project list.
+extra_projects = ["Work Notes"]

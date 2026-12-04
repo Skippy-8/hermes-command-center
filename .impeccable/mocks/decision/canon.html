@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Category standard</title>
+<style>
+:root{--bg:#09090b;--card:#18181b;--border:#27272a;--fg:#fafafa;--mute:#a1a1aa;--accent:#6366f1;--red:#ef4444}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;overflow:hidden;background:var(--bg);color:var(--fg);font:14px/1.45 -apple-system,system-ui,sans-serif;display:grid;grid-template-columns:240px 1fr}
+.mono{font-family:ui-monospace,"SF Mono",monospace;font-variant-numeric:tabular-nums}
+.side{border-right:1px solid var(--border);padding:16px;display:flex;flex-direction:column;gap:4px}
+.side b{margin-bottom:16px}
+.side a{padding:8px 10px;border-radius:6px;color:var(--mute)}
+.side a.on{background:var(--card);color:var(--fg)}
+.main{display:flex;flex-direction:column;padding:20px 24px;gap:16px}
+.bar{display:flex;align-items:center;gap:12px}
+.bar h1{font-size:20px}
+.sel{border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--mute)}
+.kbd{margin-left:auto;border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--mute)}
+.alert{border:1px solid var(--red);background:#1c0d0d;border-radius:8px;padding:12px 16px;display:flex;align-items:center;gap:16px}
+.alert code{background:#000;padding:4px 8px;border-radius:4px}
+.btn{border:1px solid var(--border);border-radius:6px;padding:6px 12px}
+.btn.p{background:var(--fg);color:#000}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:1;min-height:0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;display:flex;flex-direction:column;min-height:0}
+.ch{padding:14px 16px;border-bottom:1px solid var(--border);font-weight:600}
+.cb{flex:1;padding:16px;display:flex;flex-direction:column;gap:10px}
+.u{align-self:flex-end;background:#27272a;border-radius:8px;padding:8px 12px;max-width:80%}
+.row{display:grid;grid-template-columns:120px 1fr 60px;gap:8px;padding:6px 0;border-bottom:1px solid var(--border)}
+.row .d{text-align:right;color:var(--mute)}
+.inp{margin:12px 16px 16px;border:1px solid var(--border);border-radius:8px;padding:12px;color:var(--mute)}
+table{width:100%;border-collapse:collapse}
+td,th{padding:8px 12px;border-bottom:1px solid var(--border);text-align:left}
+th{color:var(--mute);font-weight:500}
+.badge{background:#27272a;border-radius:9999px;padding:2px 8px;font-size:12px}
+.badge.r{background:var(--red)}
+</style></head><body>
+<aside class="side"><b>Hermes Command Center</b><a class="on">Mission Control</a><a>Memory</a><a>Projects</a><a>Models</a><a>Audit</a></aside>
+<main class="main">
+ <div class="bar"><h1>Mission Control</h1><span class="sel">open-bps ▾</span><span class="sel mono">deepseek/deepseek-v4-flash</span><span class="kbd">⌘K</span></div>
+ <div class="alert"><b>Approval needed</b><code class="mono">rm -rf build/</code><span style="color:var(--mute)">open-bps · 4:23 left</span><span style="margin-left:auto" class="btn p">Deny</span><span class="btn">Allow once</span></div>
+ <table class="card"><tr><th>Run</th><th>Project</th><th>Status</th><th>Tokens</th></tr>
+  <tr><td class="mono">40f375</td><td>open-bps</td><td><span class="badge r">approval</span></td><td class="mono">12,481</td></tr>
+  <tr><td class="mono">68397d</td><td>quantlab</td><td><span class="badge">running</span></td><td class="mono">118,560</td></tr></table>
+ <div class="grid">
+  <div class="card"><div class="ch">Chat</div><div class="cb"><div class="u">Refactor the parser module and run the test suite.</div><div>I'll inspect the parser, then clear build/ and run pytest.</div></div><div class="inp">Message Hermes…</div></div>
+  <div class="card"><div class="ch">Live stream</div><div class="cb"><div class="row mono"><span>read_file</span><span>src/parser/core.py</span><span class="d">0.12s</span></div><div class="row mono"><span>search_files</span><span>"def parse_"</span><span class="d">0.31s</span></div><div class="row mono"><span>terminal</span><span>rm -rf build/</span><span class="d">held</span></div></div></div>
+ </div>
+</main>
+</body></html>

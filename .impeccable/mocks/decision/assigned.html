@@ -1,0 +1,85 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Signal Box Diagram</title>
+<style>
+:root{--ground:#141a18;--panel:#1c2421;--seam:#2b3531;--ink:#d4dbd7;--mute:#86938d;--occ:#e8a33d;--danger:#e5484d;--clear:#3fb46f;--set:#f2f5f3;--berth:#0b0e0d}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;overflow:hidden;background:var(--ground);color:var(--ink);font:13px/1.4 -apple-system,"SF Pro Text",system-ui,sans-serif;display:grid;grid-template-columns:56px 1fr}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+.rail{background:#101513;border-right:1px solid var(--seam);display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:14px}
+.rail i{width:28px;height:28px;border-radius:6px;background:var(--panel);display:block}
+.rail i.on{outline:1px solid var(--set)}
+.main{display:grid;grid-template-rows:44px 168px 1fr}
+.top{display:flex;align-items:center;gap:16px;padding:0 16px;border-bottom:1px solid var(--seam)}
+.chip{background:var(--panel);border:1px solid var(--seam);border-radius:6px;padding:4px 10px}
+.top .k{margin-left:auto;color:var(--mute)}
+.diagram{background:#0f1412;border-bottom:1px solid var(--seam);padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.dh{display:flex;justify-content:space-between;color:var(--mute);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.track{display:grid;grid-template-columns:72px 1fr 150px;align-items:center;gap:14px}
+.berth{background:var(--berth);color:var(--occ);border:1px solid #2a2a22;border-radius:3px;padding:3px 0;text-align:center;font-size:14px;letter-spacing:.12em}
+.line{position:relative;height:22px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.sec{height:4px;align-self:center;background:var(--ink);opacity:.35;border-radius:2px}
+.sec.occ{background:var(--occ);opacity:1;height:6px}
+.sec.done{background:var(--set);opacity:.8}
+.sec.pend{background:none;border-top:2px dashed var(--mute);opacity:.8;height:0}
+.sig{position:absolute;top:1px;width:20px;height:20px;border-radius:50%;border:2px solid #000;box-shadow:0 0 0 1px var(--seam)}
+.sig.red{background:var(--danger);box-shadow:0 0 12px var(--danger)}
+.sig.green{background:var(--clear)}
+.meta{display:flex;flex-direction:column;align-items:flex-end;gap:3px;color:var(--mute);font-size:11px}
+.budget{width:130px;height:5px;background:var(--seam);border-radius:3px;overflow:hidden}
+.budget b{display:block;height:100%;background:var(--ink)}
+.held .berth{color:#fff;background:var(--danger);border-color:var(--danger)}
+.idle .line .sec{opacity:.2}
+.work{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.pane{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--seam)}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--seam);font-weight:600}
+.ph span{font-weight:400;color:var(--mute)}
+.msgs{flex:1;padding:16px;display:flex;flex-direction:column;gap:14px}
+.u{align-self:flex-end;background:var(--panel);border:1px solid var(--seam);border-radius:8px;padding:8px 12px;max-width:80%}
+.a{max-width:90%;color:var(--ink)}
+.composer{margin:12px 16px 16px;border:1px solid var(--seam);border-radius:8px;padding:12px;color:var(--mute);display:flex;justify-content:space-between;background:var(--panel)}
+.stream{flex:1;padding:8px 16px;display:flex;flex-direction:column;gap:2px}
+.tl{display:grid;grid-template-columns:18px 140px 1fr 64px;gap:10px;align-items:center;height:28px;border-bottom:1px solid #1f2925}
+.tl .st{width:10px;height:10px;border-radius:50%;border:2px solid var(--clear)}
+.tl .st.run{border-color:var(--occ);border-style:dashed}
+.tl .d{text-align:right;color:var(--mute)}
+.th{color:var(--mute);font-style:italic;padding:6px 0 6px 28px;border-left:2px solid var(--seam);margin:4px 0}
+.gate{margin:10px 0;border:1px solid var(--danger);border-left:6px solid var(--danger);border-radius:6px;background:#2a1718;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.gate .t{display:flex;justify-content:space-between;font-weight:600}
+.gate code{background:#170d0e;padding:6px 8px;border-radius:4px;display:block}
+.btns{display:flex;gap:8px}
+.btn{border:1px solid var(--seam);background:var(--panel);border-radius:6px;padding:5px 12px}
+.btn.p{background:var(--set);color:#111;border-color:var(--set)}
+.foot{display:flex;gap:18px;padding:8px 16px;border-top:1px solid var(--seam);color:var(--mute);font-size:12px}
+</style></head><body>
+<nav class="rail"><i class="on"></i><i></i><i></i><i></i><i></i></nav>
+<div class="main">
+ <header class="top"><b>Hermes</b><span class="chip">open-bps ▾</span><span class="chip mono">deepseek/deepseek-v4-flash</span><span class="chip">1 held · 1 running · 1 idle</span><span class="k mono">⌘K</span></header>
+ <section class="diagram">
+  <div class="dh"><span>Live runs</span><span>dispatch · think · tools · gate · done</span></div>
+  <div class="track held"><span class="berth mono">2H47</span><div class="line"><i class="sec done"></i><i class="sec done"></i><i class="sec occ"></i><i class="sec pend"></i><i class="sec pend"></i><span class="sig red" style="left:59%"></span></div><div class="meta"><span>open-bps · held 0:37</span><div class="budget"><b style="width:34%"></b></div><span class="mono">341,208 / 1,000,000</span></div></div>
+  <div class="track"><span class="berth mono">1Q03</span><div class="line"><i class="sec done"></i><i class="sec occ"></i><i class="sec pend"></i><i class="sec pend"></i><i class="sec pend"></i></div><div class="meta"><span>quantlab · running 2:14</span><div class="budget"><b style="width:12%"></b></div><span class="mono">118,560 / 1,000,000</span></div></div>
+  <div class="track idle"><span class="berth mono">5C21</span><div class="line"><i class="sec done"></i><i class="sec done"></i><i class="sec done"></i><i class="sec done"></i><i class="sec"></i></div><div class="meta"><span>saas-metrics · idle 6m</span><div class="budget"><b style="width:5%"></b></div><span class="mono">47,019 / 1,000,000</span></div></div>
+ </section>
+ <section class="work">
+  <div class="pane">
+   <div class="ph">2H47 · open-bps <span>ACP · session local-0cc6…</span></div>
+   <div class="msgs">
+    <div class="u">Refactor the parser module and run the test suite. Clean the build dir first.</div>
+    <div class="a">I'll inspect the parser layout, then clear <span class="mono">build/</span> and run <span class="mono">pytest -q</span>.</div>
+   </div>
+   <div class="composer"><span>Follow up on 2H47…</span><span class="mono">⌘↵ Send</span></div>
+  </div>
+  <div class="pane">
+   <div class="ph">Live stream <span>thought · tools</span></div>
+   <div class="stream">
+    <div class="th">Parser tests live under tests/parser; build/ holds stale wheels…</div>
+    <div class="tl"><i class="st"></i><span class="mono">read_file</span><span class="mono">src/parser/core.py</span><span class="d mono">0.12s</span></div>
+    <div class="tl"><i class="st"></i><span class="mono">search_files</span><span class="mono">"def parse_" in src/</span><span class="d mono">0.31s</span></div>
+    <div class="gate"><div class="t"><span>Signal at danger: terminal</span><span class="mono">4:23</span></div><code class="mono">rm -rf build/</code><span style="color:var(--mute)">cwd ~/Projects/open-bps · recursive delete</span><div class="btns"><span class="btn p">Deny ↵</span><span class="btn">Allow once A</span><span class="btn">This session S</span></div></div>
+    <div class="tl"><i class="st run"></i><span class="mono">terminal</span><span class="mono">pytest -q</span><span class="d mono">—</span></div>
+   </div>
+   <div class="foot mono"><span>in 12,481</span><span>out 1,092</span><span>reasoning 412</span><span>0:42</span></div>
+  </div>
+ </section>
+</div>
+</body></html>

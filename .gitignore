@@ -1,0 +1,12 @@
+.hcc/
+.env*
+**/.env*
+node_modules/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+.impeccable/questions/
+.impeccable/review/
+.playwright-mcp/
+hcc.local.toml

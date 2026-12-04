@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-23T05:17:31.801143+00:00",
+  "title": "Design System: Hermes Command Center",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Background",
+        "canonical": "#141a18",
+        "tonalRamp": [
+          "oklch(15% 0.00982 173.15)",
+          "oklch(26% 0.00982 173.15)",
+          "oklch(38% 0.00982 173.15)",
+          "oklch(49% 0.00982 173.15)",
+          "oklch(61% 0.00982 173.15)",
+          "oklch(72% 0.00982 173.15)",
+          "oklch(84% 0.00982 173.15)",
+          "oklch(95% 0.00982 173.15)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Foreground",
+        "canonical": "#dce3df",
+        "tonalRamp": [
+          "oklch(15% 0.00923 161.33)",
+          "oklch(26% 0.00923 161.33)",
+          "oklch(38% 0.00923 161.33)",
+          "oklch(49% 0.00923 161.33)",
+          "oklch(61% 0.00923 161.33)",
+          "oklch(72% 0.00923 161.33)",
+          "oklch(84% 0.00923 161.33)",
+          "oklch(95% 0.00923 161.33)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#0f1412",
+        "tonalRamp": [
+          "oklch(15% 0.00875 169.20)",
+          "oklch(26% 0.00875 169.20)",
+          "oklch(38% 0.00875 169.20)",
+          "oklch(49% 0.00875 169.20)",
+          "oklch(61% 0.00875 169.20)",
+          "oklch(72% 0.00875 169.20)",
+          "oklch(84% 0.00875 169.20)",
+          "oklch(95% 0.00875 169.20)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "#1a2220",
+        "tonalRamp": [
+          "oklch(15% 0.01213 178.37)",
+          "oklch(26% 0.01213 178.37)",
+          "oklch(38% 0.01213 178.37)",
+          "oklch(49% 0.01213 178.37)",
+          "oklch(61% 0.01213 178.37)",
+          "oklch(72% 0.01213 178.37)",
+          "oklch(84% 0.01213 178.37)",
+          "oklch(95% 0.01213 178.37)"
+        ]
+      },
+      "card-foreground": {
+        "role": "neutral",
+        "displayName": "Card Foreground",
+        "canonical": "#dce3df",
+        "tonalRamp": [
+          "oklch(15% 0.00923 161.33)",
+          "oklch(26% 0.00923 161.33)",
+          "oklch(38% 0.00923 161.33)",
+          "oklch(49% 0.00923 161.33)",
+          "oklch(61% 0.00923 161.33)",
+          "oklch(72% 0.00923 161.33)",
+          "oklch(84% 0.00923 161.33)",
+          "oklch(95% 0.00923 161.33)"
+        ]
+      },
+      "popover": {
+        "role": "neutral",
+        "displayName": "Popover",
+        "canonical": "#1c2421",
+        "tonalRamp": [
+          "oklch(15% 0.01276 170.52)",
+          "oklch(26% 0.01276 170.52)",
+          "oklch(38% 0.01276 170.52)",
+          "oklch(49% 0.01276 170.52)",
+          "oklch(61% 0.01276 170.52)",
+          "oklch(72% 0.01276 170.52)",
+          "oklch(84% 0.01276 170.52)",
+          "oklch(95% 0.01276 170.52)"
+        ]
+      },
+      "popover-foreground": {
+        "role": "neutral",
+        "displayName": "Popover Foreground",
+        "canonical": "#dce3df",
+        "tonalRamp": [
+          "oklch(15% 0.00923 161.33)",
+          "oklch(26% 0.00923 161.33)",
+          "oklch(38% 0.00923 161.33)",
+          "oklch(49% 0.00923 161.33)",
+          "oklch(61% 0.00923 161.33)",
+          "oklch(72% 0.00923 161.33)",
+          "oklch(84% 0.00923 161.33)",
+          "oklch(95% 0.00923 161.33)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Primary",
+        "canonical": "#f2f5f3",
+        "tonalRamp": [
+          "oklch(15% 0.00413 157.18)",
+          "oklch(26% 0.00413 157.18)",
+          "oklch(38% 0.00413 157.18)",
+          "oklch(49% 0.00413 157.18)",
+          "oklch(61% 0.00413 157.18)",
+          "oklch(72% 0.00413 157.18)",
+          "oklch(84% 0.00413 157.18)",
+          "oklch(95% 0.00413 157.18)"
+        ]
+      },
+      "primary-foreground": {
+        "role": "neutral",
+        "displayName": "Primary Foreground",
+        "canonical": "#111614",
+        "tonalRamp": [
+          "oklch(15% 0.00866 169.28)",
+          "oklch(26% 0.00866 169.28)",
+          "oklch(38% 0.00866 169.28)",
+          "oklch(49% 0.00866 169.28)",
+          "oklch(61% 0.00866 169.28)",
+          "oklch(72% 0.00866 169.28)",
+          "oklch(84% 0.00866 169.28)",
+          "oklch(95% 0.00866 169.28)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Secondary",
+        "canonical": "#222c29",
+        "tonalRamp": [
+          "oklch(15% 0.01489 175.03)",
+          "oklch(26% 0.01489 175.03)",
+          "oklch(38% 0.01489 175.03)",
+          "oklch(49% 0.01489 175.03)",
+          "oklch(61% 0.01489 175.03)",
+          "oklch(72% 0.01489 175.03)",
+          "oklch(84% 0.01489 175.03)",
+          "oklch(95% 0.01489 175.03)"
+        ]
+      },
+      "secondary-foreground": {
+        "role": "neutral",
+        "displayName": "Secondary Foreground",
+        "canonical": "#dce3df",
+        "tonalRamp": [
+          "oklch(15% 0.00923 161.33)",
+          "oklch(26% 0.00923 161.33)",
+          "oklch(38% 0.00923 161.33)",
+          "oklch(49% 0.00923 161.33)",
+          "oklch(61% 0.00923 161.33)",
+          "oklch(72% 0.00923 161.33)",
+          "oklch(84% 0.00923 161.33)",
+          "oklch(95% 0.00923 161.33)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#1e2724",
+        "tonalRamp": [
+          "oklch(15% 0.01387 172.95)",
+          "oklch(26% 0.01387 172.95)",
+          "oklch(38% 0.01387 172.95)",
+          "oklch(49% 0.01387 172.95)",
+          "oklch(61% 0.01387 172.95)",
+          "oklch(72% 0.01387 172.95)",
+          "oklch(84% 0.01387 172.95)",
+          "oklch(95% 0.01387 172.95)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Muted Foreground",
+        "canonical": "#93a19a",
+        "tonalRamp": [
+          "oklch(15% 0.01882 164.41)",
+          "oklch(26% 0.01882 164.41)",
+          "oklch(38% 0.01882 164.41)",
+          "oklch(49% 0.01882 164.41)",
+          "oklch(61% 0.01882 164.41)",
+          "oklch(72% 0.01882 164.41)",
+          "oklch(84% 0.01882 164.41)",
+          "oklch(95% 0.01882 164.41)"
+        ]
+      },
+      "accent": {
+        "role": "neutral",
+        "displayName": "Accent",
+        "canonical": "#26312d",
+        "tonalRamp": [
+          "oklch(15% 0.01662 171.05)",
+          "oklch(26% 0.01662 171.05)",
+          "oklch(38% 0.01662 171.05)",
+          "oklch(49% 0.01662 171.05)",
+          "oklch(61% 0.01662 171.05)",
+          "oklch(72% 0.01662 171.05)",
+          "oklch(84% 0.01662 171.05)",
+          "oklch(95% 0.01662 171.05)"
+        ]
+      },
+      "accent-foreground": {
+        "role": "neutral",
+        "displayName": "Accent Foreground",
+        "canonical": "#eef2f0",
+        "tonalRamp": [
+          "oklch(15% 0.00500 165.01)",
+          "oklch(26% 0.00500 165.01)",
+          "oklch(38% 0.00500 165.01)",
+          "oklch(49% 0.00500 165.01)",
+          "oklch(61% 0.00500 165.01)",
+          "oklch(72% 0.00500 165.01)",
+          "oklch(84% 0.00500 165.01)",
+          "oklch(95% 0.00500 165.01)"
+        ]
+      },
+      "destructive": {
+        "role": "secondary",
+        "displayName": "Destructive",
+        "canonical": "#e5484d",
+        "tonalRamp": [
+          "oklch(15% 0.19334 23.03)",
+          "oklch(26% 0.19334 23.03)",
+          "oklch(38% 0.19334 23.03)",
+          "oklch(49% 0.19334 23.03)",
+          "oklch(61% 0.19334 23.03)",
+          "oklch(72% 0.19334 23.03)",
+          "oklch(84% 0.19334 23.03)",
+          "oklch(95% 0.19334 23.03)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "#2b3531",
+        "tonalRamp": [
+          "oklch(15% 0.01528 169.17)",
+          "oklch(26% 0.01528 169.17)",
+          "oklch(38% 0.01528 169.17)",
+          "oklch(49% 0.01528 169.17)",
+          "oklch(61% 0.01528 169.17)",
+          "oklch(72% 0.01528 169.17)",
+          "oklch(84% 0.01528 169.17)",
+          "oklch(95% 0.01528 169.17)"
+        ]
+      },
+      "input": {
+        "role": "neutral",
+        "displayName": "Input",
+        "canonical": "#34413c",
+        "tonalRamp": [
+          "oklch(15% 0.01901 169.91)",
+          "oklch(26% 0.01901 169.91)",
+          "oklch(38% 0.01901 169.91)",
+          "oklch(49% 0.01901 169.91)",
+          "oklch(61% 0.01901 169.91)",
+          "oklch(72% 0.01901 169.91)",
+          "oklch(84% 0.01901 169.91)",
+          "oklch(95% 0.01901 169.91)"
+        ]
+      },
+      "ring": {
+        "role": "neutral",
+        "displayName": "Ring",
+        "canonical": "#c9d3ce",
+        "tonalRamp": [
+          "oklch(15% 0.01282 164.75)",
+          "oklch(26% 0.01282 164.75)",
+          "oklch(38% 0.01282 164.75)",
+          "oklch(49% 0.01282 164.75)",
+          "oklch(61% 0.01282 164.75)",
+          "oklch(72% 0.01282 164.75)",
+          "oklch(84% 0.01282 164.75)",
+          "oklch(95% 0.01282 164.75)"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Track",
+        "canonical": "#5d6b65",
+        "tonalRamp": [
+          "oklch(15% 0.01939 167.90)",
+          "oklch(26% 0.01939 167.90)",
+          "oklch(38% 0.01939 167.90)",
+          "oklch(49% 0.01939 167.90)",
+          "oklch(61% 0.01939 167.90)",
+          "oklch(72% 0.01939 167.90)",
+          "oklch(84% 0.01939 167.90)",
+          "oklch(95% 0.01939 167.90)"
+        ]
+      },
+      "set": {
+        "role": "primary",
+        "displayName": "Set",
+        "canonical": "#f2f5f3",
+        "tonalRamp": [
+          "oklch(15% 0.00413 157.18)",
+          "oklch(26% 0.00413 157.18)",
+          "oklch(38% 0.00413 157.18)",
+          "oklch(49% 0.00413 157.18)",
+          "oklch(61% 0.00413 157.18)",
+          "oklch(72% 0.00413 157.18)",
+          "oklch(84% 0.00413 157.18)",
+          "oklch(95% 0.00413 157.18)"
+        ]
+      },
+      "occupied": {
+        "role": "primary",
+        "displayName": "Occupied",
+        "canonical": "#e8a33d",
+        "tonalRamp": [
+          "oklch(15% 0.13988 72.95)",
+          "oklch(26% 0.13988 72.95)",
+          "oklch(38% 0.13988 72.95)",
+          "oklch(49% 0.13988 72.95)",
+          "oklch(61% 0.13988 72.95)",
+          "oklch(72% 0.13988 72.95)",
+          "oklch(84% 0.13988 72.95)",
+          "oklch(95% 0.13988 72.95)"
+        ]
+      },
+      "clear": {
+        "role": "secondary",
+        "displayName": "Clear",
+        "canonical": "#3fb46f",
+        "tonalRamp": [
+          "oklch(15% 0.14603 153.77)",
+          "oklch(26% 0.14603 153.77)",
+          "oklch(38% 0.14603 153.77)",
+          "oklch(49% 0.14603 153.77)",
+          "oklch(61% 0.14603 153.77)",
+          "oklch(72% 0.14603 153.77)",
+          "oklch(84% 0.14603 153.77)",
+          "oklch(95% 0.14603 153.77)"
+        ]
+      },
+      "danger": {
+        "role": "secondary",
+        "displayName": "Danger",
+        "canonical": "#e5484d",
+        "tonalRamp": [
+          "oklch(15% 0.19334 23.03)",
+          "oklch(26% 0.19334 23.03)",
+          "oklch(38% 0.19334 23.03)",
+          "oklch(49% 0.19334 23.03)",
+          "oklch(61% 0.19334 23.03)",
+          "oklch(72% 0.19334 23.03)",
+          "oklch(84% 0.19334 23.03)",
+          "oklch(95% 0.19334 23.03)"
+        ]
+      },
+      "describer": {
+        "role": "neutral",
+        "displayName": "Describer",
+        "canonical": "#0b0e0d",
+        "tonalRamp": [
+          "oklch(15% 0.00531 173.58)",
+          "oklch(26% 0.00531 173.58)",
+          "oklch(38% 0.00531 173.58)",
+          "oklch(49% 0.00531 173.58)",
+          "oklch(61% 0.00531 173.58)",
+          "oklch(72% 0.00531 173.58)",
+          "oklch(84% 0.00531 173.58)",
+          "oklch(95% 0.00531 173.58)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Pane Title",
+        "purpose": "Compact section hierarchy."
+      },
+      "data": {
+        "displayName": "Operational Data",
+        "purpose": "Mono arguments, paths and tabular counters."
+      }
+    },
+    "shadows": [
+      {
+        "name": "selected-row",
+        "value": "inset 0 0 0 1px var(--track)",
+        "purpose": "Selected compact activity row."
+      },
+      {
+        "name": "tool-sheet",
+        "value": "none",
+        "purpose": "Inspection and handoff sheets use seams, not shadows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Drawer exit."
+      },
+      {
+        "name": "ease-spring",
+        "value": "linear(0, 0.0415, 0.1397, 0.2641, 0.3947, 0.5191, 0.6301, 0.7248, 0.8024, 0.8638, 0.911, 0.9459, 0.971, 0.9881, 0.9993, 1.006, 1.0096, 1.011, 1.011, 1.0101, 1.0088, 1.0074, 1.006, 1.0047, 1.0035, 1.0026, 1.0018, 1.0012, 1.0008, 1.0004, 1)",
+        "purpose": "Sampled CSS spring for drawer entrance."
+      },
+      {
+        "name": "drawer-enter",
+        "value": "450ms",
+        "purpose": "Transform/opacity entrance."
+      },
+      {
+        "name": "drawer-exit",
+        "value": "150ms",
+        "purpose": "Transform/opacity exit."
+      },
+      {
+        "name": "button-feedback",
+        "value": "120ms",
+        "purpose": "Control state transition; active scale .97, removed for reduced motion."
+      },
+      {
+        "name": "permission-feedback",
+        "value": "1500ms",
+        "purpose": "Local Permission sent label; then restore actual activity."
+      },
+      {
+        "name": "command-palette",
+        "value": "none",
+        "purpose": "No open/close animation."
+      },
+      {
+        "name": "context-indicator",
+        "value": "none",
+        "purpose": "No progress interpolation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop-minimum",
+        "value": "1440px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Implemented primary control variant.",
+      "html": "<button class=\"ds-button-primary ds-control\">Dispatch</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:transform 120ms,color 120ms,background-color 120ms,border-color 120ms;background:var(--primary);color:var(--primary-foreground);}.ds-button-primary:hover{background:color-mix(in srgb,var(--primary) 80%,transparent);}.ds-button-primary:active{transform:scale(.97)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-primary:active{transform:none}}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Implemented outline control variant.",
+      "html": "<button class=\"ds-button-outline ds-control\">Review & draft</button>",
+      "css": ".ds-button-outline{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:transform 120ms,color 120ms,background-color 120ms,border-color 120ms;background:color-mix(in srgb,var(--input) 30%,transparent);color:var(--foreground);border-color:var(--input);}.ds-button-outline:hover{background:color-mix(in srgb,var(--input) 50%,transparent);}.ds-button-outline:active{transform:scale(.97)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-outline:active{transform:none}}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Implemented secondary control variant.",
+      "html": "<button class=\"ds-button-secondary ds-control\">Mission Control</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:transform 120ms,color 120ms,background-color 120ms,border-color 120ms;background:var(--secondary);color:var(--secondary-foreground);}.ds-button-secondary:hover{background:color-mix(in oklch,var(--secondary),var(--foreground) 5%);}.ds-button-secondary:active{transform:scale(.97)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-secondary:active{transform:none}}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Implemented ghost control variant.",
+      "html": "<button class=\"ds-button-ghost ds-control\">New task</button>",
+      "css": ".ds-button-ghost{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:transform 120ms,color 120ms,background-color 120ms,border-color 120ms;background:transparent;color:var(--foreground);}.ds-button-ghost:hover{background:color-mix(in srgb,var(--muted) 50%,transparent);}.ds-button-ghost:active{transform:scale(.97)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-ghost:active{transform:none}}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Compact dark field with visible keyboard focus.",
+      "html": "<input class=\"ds-input ds-control\" aria-label=\"Search knowledge\" placeholder=\"Find a decision, rule or gotcha\u2026\">",
+      "css": ".ds-input{height:32px;width:100%;min-width:0;border:1px solid var(--input);border-radius:var(--radius);background:color-mix(in srgb,var(--input) 30%,transparent);color:var(--foreground);padding:4px 10px;font:14px var(--font-sans)}.ds-input::placeholder{color:var(--muted-foreground)}.ds-input:hover{border-color:var(--ring)}.ds-input:focus-visible{border-color:var(--ring);box-shadow:0 0 0 3px color-mix(in srgb,var(--ring) 50%,transparent)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Navigation Rail",
+      "kind": "nav",
+      "description": "Five live destinations in rail order; Alt/Option 1\u20135 navigates and closes the command palette. Active links use secondary fill.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Preview navigation\"><a class=\"ds-nav-link ds-control\" href=\"#\" aria-label=\"Mission Control\" title=\"Mission Control\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M2 12h4l3-9 6 18 3-9h4\"/></svg></a><a class=\"ds-nav-link ds-control\" href=\"#\" aria-label=\"Memory &amp; Handoffs\" title=\"Memory &amp; Handoffs\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 7v14M3 3h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6v18h-6a3 3 0 0 0-3 0 3 3 0 0 0-3 0H3z\"/></svg></a><a class=\"ds-nav-link ds-control\" href=\"#\" aria-label=\"Projects\" title=\"Projects\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M3 7V4h6l2 3h10v13H3z\"/></svg></a><a class=\"ds-nav-link ds-control\" href=\"#\" aria-label=\"Models\" title=\"Models\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 3v18M3 7h18M3 17h18M7 3v18M17 3v18\"/></svg></a><a class=\"ds-nav-link ds-control\" href=\"#\" aria-label=\"Skills &amp; Privacy\" title=\"Skills &amp; Privacy\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 3l8 4v6c0 5-8 8-8 8s-8-3-8-8V7zM9 12l2 2 4-4\"/></svg></a></nav>",
+      "css": ".ds-nav{width:56px;min-height:248px;background:var(--panel);border-right:1px solid var(--border);display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:14px}.ds-nav-link{width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:var(--radius);color:var(--foreground);text-decoration:none}.ds-nav-link[aria-current=page]{background:var(--secondary)}.ds-nav-link:hover{background:var(--muted)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Outline Badge",
+      "kind": "chip",
+      "refersTo": "badge-outline",
+      "description": "Noninteractive compact count or status label.",
+      "html": "<span class=\"ds-badge\">Open handoffs</span>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;height:20px;width:fit-content;border:1px solid var(--border);border-radius:32px;padding:2px 8px;font:500 12px/16px var(--font-sans);color:var(--foreground)}"
+    },
+    {
+      "name": "Approval Gate",
+      "kind": "card",
+      "refersTo": "approval-gate",
+      "description": "Prominent independent pending-permission container.",
+      "html": "<section class=\"ds-gate ds-control\" tabindex=\"0\" aria-label=\"Approval required\"><strong>Approval required</strong><p>Review the offered permission scope and payload.</p></section>",
+      "css": ".ds-gate{padding:10px 12px;border:1px solid var(--danger);border-radius:6px;background:color-mix(in srgb,var(--danger) 8%,var(--background));font:14px/20px var(--font-sans);color:var(--foreground)}.ds-gate p{color:var(--muted-foreground);font-size:12px}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Tool Row",
+      "kind": "custom",
+      "refersTo": "tool-row",
+      "description": "Payload-first compact tool inspection trigger.",
+      "html": "<button class=\"ds-tool ds-control\"><span>Tool</span><code>Arguments</code><span>\u2014</span></button>",
+      "css": ".ds-tool{display:flex;align-items:center;gap:12px;width:100%;height:32px;border:0;border-bottom:1px solid var(--border);background:transparent;color:var(--foreground);text-align:left;font:13px var(--font-sans);cursor:pointer}.ds-tool>span:first-child{width:180px;flex-shrink:0}.ds-tool code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:12px var(--font-mono)}.ds-tool>span:last-child{width:64px;text-align:right;color:var(--muted-foreground)}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Collapsed Reasoning",
+      "kind": "custom",
+      "refersTo": "reasoning",
+      "description": "Native details keeps reasoning available without dominating tools.",
+      "html": "<details class=\"ds-reasoning\"><summary class=\"ds-control\">Reasoning</summary><p>Expanded reasoning text.</p></details>",
+      "css": ".ds-reasoning{background:var(--panel);border-radius:4px;color:var(--muted-foreground);font-family:var(--font-sans)}.ds-reasoning summary{cursor:pointer;padding:8px;font-size:13px;list-style:none}.ds-reasoning p{padding:4px 12px 12px;font-size:13px;line-height:1.6}.ds-control:focus-visible{outline:2px solid var(--ring);outline-offset:2px}.ds-control:disabled{opacity:.5;pointer-events:none}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Signal Box",
+    "overview": "Signal Box is a dark, flat instrument panel for supervising local agent work throughout the day. Deep green-grey surfaces, off-white ink and hairline seams keep a dense interface calm; amber identifies activity and red makes work awaiting permission unmistakable.\n\nTask and project carry identity. Headcodes, paths, tool arguments and tabular counters support inspection without competing with the task. The visual system prioritizes truthful state, keyboard access and deliberate action.",
+    "keyCharacteristics": [
+      "Dense desktop workspace with stable seams and independently scrolling panes.",
+      "Task/project primacy and compact, literal activity states.",
+      "Tools-first inspection, prominent approval gates and restrained motion."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Rule",
+        "body": "Use danger red for held work and clear green for brief permission-delivered feedback. A permission response does not make a running task complete.",
+        "section": "colors"
+      },
+      {
+        "name": "The Data Rule",
+        "body": "Use tabular numerals for latency, context, token and time counters; reserve mono for data and operational handles.",
+        "section": "typography"
+      },
+      {
+        "name": "The Seam Rule",
+        "body": "Separate persistent workspace surfaces with hairline borders and tonal steps; keep the inspection drawer shadowless.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do lead activity rows with the task and project, leaving headcodes secondary.",
+      "Do keep pending approvals outside traces with literal options, payload and expiry.",
+      "Do start reasoning groups collapsed and make tools directly inspectable.",
+      "Do preserve visible keyboard focus, text/icon state cues and reduced-motion behavior.",
+      "Do show actual context and source availability, including empty and error states."
+    ],
+    "donts": [
+      "Don't restore five-stage railway tracks or imply sequential completion estimates.",
+      "Don't turn the brief green Permission sent state into permanent run-success styling.",
+      "Don't animate the command palette or continuously animate context progress.",
+      "Don't add a mobile layout, decorative display font, raster texture or illustrative hero to this desktop supervisor.",
+      "Don't claim pane sizes persist across reloads; this implementation initializes its split each mount."
+    ]
+  }
+}
